@@ -1,0 +1,25 @@
+.app-container {
+  max-width: 500px;
+  margin: 40px auto;
+  direction: rtl;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+/* זה העיצוב שיסמן משימה שהושלמה */
+.task-item span {
+  flex-grow: 1;
+  text-align: right;
+  margin-right: 10px;
+}
